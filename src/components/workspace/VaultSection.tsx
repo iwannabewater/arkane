@@ -60,7 +60,7 @@ export function VaultSection({
             <button
               type="button"
               onClick={onAdd}
-              className="tap-target interactive-surface mt-6 inline-flex w-fit items-center gap-2 rounded-xl bg-arkane-green px-5 font-semibold text-arkane-canvas shadow-amber active:scale-[0.96]"
+              className="tap-target interactive-surface mt-6 hidden w-fit items-center gap-2 rounded-xl bg-arkane-green px-5 font-semibold text-arkane-canvas shadow-amber active:scale-[0.96] sm:inline-flex"
             >
               <Plus className="h-4 w-4" />
               {t.add}
