@@ -12,7 +12,7 @@
     "check": "npm run test && npm run build"
   },
   "dependencies": {
-    "@fontsource-variable/ysabeau-office": "^5.2.8",
+    "@fontsource-variable/ysabeau-office": "^5.3.0",
     "@fontsource/noto-serif-sc": "^5.2.9",
     "charter-webfont": "^4.1.0",
     "lucide-react": "^1.17.0",
